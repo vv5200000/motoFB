@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>摩托风暴 - 卡牌游戏</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="game-container">
+        <header class="game-header">
+            <h1>摩托风暴</h1>
+        </header>
+
+        <main class="game-content">
+            <div class="opponent-area player-info-area">
+                <div class="hand-label">对手手牌</div>
+                <div id="opponent-cards" class="card-area"></div>
+                <div class="stats-label">
+                    <div class="position">位置: <span id="opponent-position">0</span></div>
+                    <div class="heat">热量: <span id="opponent-heat">0</span></div>
+                </div>
+            </div>
+
+            <div class="game-track-container">
+                <div id="game-track" class="game-track"></div>
+                <div id="player-marker" class="racer-marker player-marker"></div>
+                <div id="opponent-marker" class="racer-marker opponent-marker"></div>
+            </div>
+
+            <div class="player-area player-info-area">
+                <div class="hand-label">你的手牌</div>
+                <div id="player-cards" class="card-area"></div>
+                <div class="stats-label">
+                    <div class="position">位置: <span id="player-position">0</span></div>
+                    <div class="heat">热量: <span id="player-heat">0</span></div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="game-footer">
+            <button id="draw-card">抽牌</button>
+            <button id="confirm-play">确认出牌</button>
+            <button id="end-turn" disabled>结束回合</button>
+            <button id="restart-button" style="display:none;">重新开始</button>
+        </footer>
+    </div>
+
+    <div id="tutorial-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <div class="tutorial-text">
+                <h2>《摩托风暴》游戏说明</h2>
+                <hr>
+                <h3>核心规则</h3>
+                <p>欢迎来到《摩托风暴》！这是一款基于卡牌的赛车游戏原型，你的目标是管理好赛车的热量，用最快的速度冲过终点线。</p>
+                <ul>
+                    <li><b>游戏目标</b>：成为第一个到达终点（赛道末端）的玩家。</li>
+                    <li><b>回合制</b>：你和对手轮流行动。每个回合，你都可以打出卡牌来加速。</li>
+                    <li><b>速度</b>：你每回合可以从手牌中打出 <b>1 到 3 张</b>速度卡牌。卡牌数值总和就是你的赛车本回合移动的格数。</li>
+                    <li><b>热量</b>：当你抽到热量卡时，它们会占用你的手牌空间。目前版本没有复杂的过热惩罚，但管理好你的热量是获胜的关键。</li>
+                </ul>
+                <h3>如何操作</h3>
+                <p>这是一个简易原型，操作非常直观：</p>
+                <ul>
+                    <li><b>抽牌</b>：当手牌少于7张时，点击 <b>“抽牌”</b> 按钮可以补充手牌。</li>
+                    <li><b>选择卡牌</b>：点击你想打出的卡牌。已选择的卡牌会高亮显示。</li>
+                    <li><b>确认出牌</b>：选择完卡牌后，点击 <b>“确认出牌”</b> 按钮。你的赛车会根据速度总和前进。</li>
+                    <li><b>回合结束</b>：你的赛车前进后，将自动补充手牌，并切换到对手回合。</li>
+                </ul>
+                <p>点击 <b>“开始游戏”</b> 按钮来进入游戏！</p>
+                <button id="start-game-button">开始游戏</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="game.js"></script>
+</body>
+</html>

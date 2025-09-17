@@ -1,0 +1,60 @@
+{
+  "cards": [
+    {
+      "id": "speed-1",
+      "type": "speed",
+      "value": 1,
+      "name": "慢速启动",
+      "description": "基础加速，提升1点速度"
+    },
+    {
+      "id": "speed-2",
+      "type": "speed",
+      "value": 2,
+      "name": "平稳加速",
+      "description": "稳定提升2点速度"
+    },
+    {
+      "id": "speed-3",
+      "type": "speed",
+      "value": 3,
+      "name": "急速冲刺",
+      "description": "快速提升3点速度"
+    },
+    {
+      "id": "speed-4",
+      "type": "speed",
+      "value": 4,
+      "name": "超级加速",
+      "description": "强力提升4点速度"
+    },
+    {
+      "id": "speed-5",
+      "type": "speed",
+      "value": 5,
+      "name": "光速驱动",
+      "description": "极限提升5点速度"
+    },
+    {
+      "id": "heat-1",
+      "type": "heat",
+      "value": 0,
+      "name": "微热引擎",
+      "description": "产生1点热量"
+    },
+    {
+      "id": "heat-2",
+      "type": "heat",
+      "value": 0,
+      "name": "高温引擎",
+      "description": "产生2点热量"
+    },
+    {
+      "id": "heat-3",
+      "type": "heat",
+      "value": 0,
+      "name": "极限过热",
+      "description": "产生3点热量"
+    }
+  ]
+}
